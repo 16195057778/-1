@@ -1,0 +1,8 @@
+{
+  "name": "AmlaVision & Tales",
+  "description": "A smart application combining fruit quality classification for growers and interactive storytelling for kids.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
